@@ -10,9 +10,11 @@
     "test": "jest"
   },
   "dependencies": {
+    "@react-native/new-app-screen": "0.82.1",
     "react": "19.1.1",
     "react-native": "0.82.1",
-    "@react-native/new-app-screen": "0.82.1",
+    "react-native-mmkv": "^4.0.1",
+    "react-native-nitro-modules": "^0.31.10",
     "react-native-safe-area-context": "^5.5.2"
   },
   "devDependencies": {
